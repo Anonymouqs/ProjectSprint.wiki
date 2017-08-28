@@ -16,6 +16,10 @@ Maybe make some spots only accessible to runner like vents ect. Password over bo
 
 When playing runners are the only ones able to use parkour since they have a weapon disadvantage and get momentum build up with use of parkour. 
 
-One shot headshot with any weapon is one shot with runners pistol and 2 shots
+One shot headshot with any weapon is one shot with runners pistol and 2 shots 
+
+Ideas for perks : dead silence makes runners footsteps inaudible to the snipers 
+
+Runners and Snipers have mini maps firing revels your position silencer cancels that but decrees damage    
      
 
