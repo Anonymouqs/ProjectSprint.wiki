@@ -30,6 +30,12 @@ should we have abilities that have cool downs like teleport for the runners deco
 
 on the fringes of the map have a alley protected from the middle spire have 3 runners spawn in the ally 3 on 2 on left side roof 1 on the right side both having low walls to duck behind for protection. 
 
-bomb drops out of plane in the middle of the game like a mini cutscene before the beginning ill send video for ideas          
+bomb drops out of plane in the middle of the game like a mini cutscene before the beginning ill send video for ideas
+
+im thinking having the city kind of like a abandoned city kind of idk? having plenty of low walls to vault over open cover but not too much so its not unfair for the snipers
+
+a few buildings to slide under maybe walls for some freestyle tricks
+
+if needed check out ronnie street stunts for moves he teaches how to do them to help with animation          
      
 
