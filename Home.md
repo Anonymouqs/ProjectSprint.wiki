@@ -20,6 +20,16 @@ One shot headshot with any weapon is one shot with runners pistol and 2 shots
 
 Ideas for perks : dead silence makes runners footsteps inaudible to the snipers 
 
-Runners and Snipers have mini maps firing revels your position silencer cancels that but decrees damage    
+Runners and Snipers have mini maps firing revels your position silencer cancels that but decrees damage 
+
+City Map Name : Meltdown?
+
+can snipers move off the center spire? or are they stuck there 
+
+should we have abilities that have cool downs like teleport for the runners decoy for runners? maybe overheal for snipers (2 stab kill , cant execute) grapple hook for snipers 
+
+on the fringes of the map have a alley protected from the middle spire have 3 runners spawn in the ally 3 on 2 on left side roof 1 on the right side both having low walls to duck behind for protection. 
+
+bomb drops out of plane in the middle of the game like a mini cutscene before the beginning ill send video for ideas          
      
 
